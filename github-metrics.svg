@@ -190,7 +190,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    1.07m added, 370k removed
+                                    1.09m added, 391k removed
                                 </div>
                             </section>
                             <section>
@@ -2541,7 +2541,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>traumzip/Ounce2NX</span>
-                                        <span>starred 4 days ago</span>
+                                        <span>starred 5 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you.</div>
@@ -2562,26 +2562,26 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        571
+                                        595
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                         </svg>
-                                        57
+                                        59
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                             <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                                         </svg>
-                                        34
+                                        36
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        9
+                                        10
                                     </div>
                                 </div>
                             </section>
@@ -2594,7 +2594,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>azselim/localsend-nx</span>
-                                        <span>starred 5 days ago</span>
+                                        <span>starred 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Unofficial LocalSend client for Nintendo Switch homebrew. "Airdrop" files and text between your Switch and phones or computers over Wi-Fi.</div>
@@ -2615,7 +2615,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                         </svg>
-                                        48
+                                        51
                                     </div>
                                     <div>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -2687,7 +2687,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        27.9k
+                                        28k
                                     </div>
                                 </div>
                             </section>
@@ -2704,8 +2704,8 @@
                 </h2>
                 <div class="row">
                     <section class="people">
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABQYHAQIE/8QAMRAAAgEDAgMFBQkAAAAAAAAAAQMCBAURAAYSEyEHFDGBsRYiQWGRIyQzQ1FSccHh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgQFAf/EAB0RAAICAgMBAAAAAAAAAAAAAAACAQMREhMhMSP/2gAMAwEAAhEDEQA/ABe3WhlPCow0jJxyxk5/rx0/7erm1VrmeVULgYnhD44IOtLbY2WBZSxFOF8TJ5iepBOcY+Q9NdjqySa6mWiPNRIsmVR8cCGM4/kjUnk38LddeI9FI2i4e0aKx1IVQU4Z4m5zH9/066ri7W5kBLij1/QaTd7dduVjXSwe6tYWx8BhZ0E2n2jXV9jR91pWlf2fGyRycaGxZfuAG+c4gCWrcgfUwrUIWtdQwNYwjM55+JPmdUBVClXd3rPMC1hccHzPpD6ag9gdOFgXEHpCMANWOwVLZUSsy/LEvPGtddfA1bIC7Y940Fr2s21QMGXO4L4AsH8NfxmfQf5pH2RXlNihHuIqPezx4+Q6eGl/tspFIvynL4uYxZEiT44zjWdi3CoXZDGM+gafQaZrrjUVd5luz//Z" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABwYIBAX/xAAvEAABBAEDAQUGBwAAAAAAAAABAgMEEQUAEiEGBxMiMUEII2FxodEzUYGCkcHh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD1faby8qPgsHgILiwcg6pbyQeVhFBA+RJv9uiHpmO5hsktuezI78AeFN7KH5kEaXu2PELl9SYrKymHDDDbYDt8bwSdh+p+N6noeOhy48mQ80sLabJ3brP6D+NAhdNdT5xmBHYhsiPGUbpoBxZFWVi74/3Stic6iVBbcWbX5K4rnUH2MxIK4LmQWh0yWh3TZUTQTz5ffSlHQ2WUqShHiG40PXQZA6/7YY3UePfw7GLW3CblIcYlpe8ZAvkor1BJ89S8PqloOrafX7t3jvrP1H3GoNf4e6zd/wBa7lNNpZYpA3qUSV2b4uvh66I1N2SZyJHwcRljJwpheKgWnHwysOXXAVe6/AOK9ONL0bIKajtNvM+8SgBW1fF1rJvTEdnM4jCvPNpYeaiSChbAohQG4q5vkkm9TfUedykPIpEWc8yh6Oy+pCCAApbaVKofMnRX/9k=" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAABwYDBQj/xAAwEAABBAEDAgMFCQEAAAAAAAABAgMEBREABiEHMRITURhSYYGTFDI1QUJVcZHTsf/EABgBAAMBAQAAAAAAAAAAAAAAAAQFBgIH/8QAIhEAAQMEAQUBAAAAAAAAAAAAAQIDBAAFESESEzFBUWHh/9oADAMBAAIRAxEAPwBCv7FFRTT7BxPiRGZU74ffIHA+eh12m6nX0OsuWJrwbs3EhiPFl+UW0Lz4VqQCMJODyfTnSN1UdSz0/ulLOAWggfyVgD/utVtTbkhVZAn197CdWYrUcymoWS8y2CA0vLmCADg8A8DPbUJY3YkZhT0gdzgaz4/afT0uuLCG/VZdhTtwwr2x2vvAhyxiNIkNPBQV5jRx+odxyOe/fOrzOjOibZqeqzURdnFkurq/sbUdhnykxkt+Epbxk/klR75/vSURzpZeQwmTzaGEqAI1ii4XIt8XO4qbp4cLqVux+pWrzdvUqkuzfCeJT5yEtZ9wYUT64+ek2dsKjfcC4jDtdwEuIgOeQl1IGAkgcduMjB+OuUelPUi32RW2LNTGr3kyHkLWZKFqOfDjjCxq49oTdf7fR/Rd/wBddAjQGY7PQAyB78/anXH3HF9QndLe+umlZYUzbm34kevvK0ebXvsoCSVjnwOe8lRznPrn1zB7b31T3NQzLkzGoMn7jzDvdKx3x8NT/tCbrx+H0f0Xf9dA859b86U8cJU48tZCBgZKj20PcbUzOwFjYrceYuKo43mv/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcCBQgD/8QAKhAAAQMDAwMDBAMAAAAAAAAAAQIDBAAFEQYSIQcTMUFRYRRCgbFScaH/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAwX/xAAbEQADAQEBAQEAAAAAAAAAAAABAgMAERITUf/aAAwDAQACEQMRAD8Au+uur3NLW1qFCd7ciUlQUQ2d4GPsPissyBIcBmuOuO9wnndk/mtgdXdAs68trHZkiNNjctKUMo+Qf8pfv6Bt1hH0bzKJG9IcU4oZBPr59jQZ3WSj9zjBqscsem+pZiri1Z5TpdiO5DQOSWyBnj4pgPRylwihm1Gwad1GHJBajR2m1uR3FZPccWcHnHAA/YonVORJPeZUh1pfKVoVwRWnE+x0YFR8zw441z1Eh6ftklpuShV0KcNNAZ2E+p9vOcetJXQdwmXh27xLpc5MhpQDwKnicukjJPwQMfgUC3SdInT1yJLhW646paj7mq5LrjW/tOLb3jtr2HG5PHBo7QULwa63b0GxDrm8RrjMbYipBajZQl3+X9fFd9OapNvtiYrxbw2o7N45wef3mhLAqB80iY+Y4Majmh6d/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGwAAAAcBAAAAAAAAAAAAAAAAAQIDBAUGBwj/xAAtEAABAwMCAwYHAQAAAAAAAAABAgMEAAURBiESMVEHEyJBYXEVFjJSgZGh8P/EABcBAAMBAAAAAAAAAAAAAAAAAAACBAP/xAAkEQACAgIBAQkAAAAAAAAAAAABAgMEABEFEhMVISIxMkFR0f/aAAwDAQACEQMRAD8APovXcxJahEyJFsSOBLSgOZ9cUFz7WXGpi2LRapU6O2rhdlsIUpIPQYGKbR+z+7Qn21wHUBHgLjeQAT5030qqfYgiBClNQ3CXFhp1kEhZJIG/nyGPSoa11kBVH2MK1CGw23Xesm7Vrh248cu3SnEOt+BxJyHEnoQeVJSLm9JdLrslxxauauPNGvWnLlcLvLu0JtDvxANOOKSQ2dkYz75H9qC+U9TJKghDaU52HfCm7yB9zDeZT1khkKgZdLvqe02ZGZywF4yG0nKz+Kpmn7/Iv2ojNgRIJYU/3eHQXA2jAGTg8zjfyrL9TzX5OrLmH18Y79be/wBqVBIH6oLRKdhKkpjkJDzOTt9J23HQ1RT4KJI97833+YsVo15Oojeb3atUW59+XFclMrLMhxpLiVbEA7Z6GpousHdJCh1rnBDhjsrcaCUr4eeK1XQUt5/TrZcWSUrUke3+NQ8tw8UCiVPU+Bxe3LSFj85//9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwcEBQYI/8QALhAAAgEDAwEGBAcAAAAAAAAAAQIDBAURAAYhEgcTFDFBwSIjcaEWQlFhgbHR/8QAFgEBAQEAAAAAAAAAAAAAAAAABgUE/8QAIREAAQQCAgIDAAAAAAAAAAAAAQACAwQRIQUSMVGR0fH/2gAMAwEAAhEDEQA/AKvs5ooaXalAyxIssqdcjActknGT9NY38Wy0m7Kq6U9AzUM8nh+9lJQHGAcHyzxn+dDffslvs1uobRFHmGnjWSaUZy3SM4H11admF824aW4Q7oZEpIB4oRSS/LL5fIRM+oIGAD/h2GkS+SWVuc/f4ltq90jjigdjA38Jj26qjraOGrgz3c0Ydc+eDpddoUHRuJn5+bEj+3trb7ar6CutNMbZMrxJGoCg/HGMeRHpod8si3OqjmadkKxhMBAfUn31MgcIJHA68qlYYLMTSNnSSO8hSU+5Jaaki6IoiImGcgsBzqqFKhqooekDvDzj9PM/bUe8TvPdKiaQ5kd3cn9znU+k+K8jP5YuPtphXZ1jaEIuv7zuKLtyomt156EleNw2VIONP+nvVC9LBJLVwRPIgcozgEZ1zpcHMd3jZMA8f1ptdne3bduLbUdwuUbtUvI6ko5UYBwONYOWqslYC72qnA2nxSOYPBGV/9k=" width="28" height="28" alt="" />
@@ -2860,7 +2860,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 12 Dec 2026, 23:43:07 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 13 Dec 2026, 14:21:56 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
